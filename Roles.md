@@ -3,9 +3,9 @@ Title field contains persian representation of the Role.
 "Administrator".Title = "مدیر سایت"
 
 # User To Role Assignment
-User the following query:
+Use the following query:
 <br />
 SELECT AspNetUsers.UserName, AspNetRoles.Name AS 'Role', AspNetRoles.Title<br />
-	&#09;FROM AspNetRoles JOIN <br />
-		&#09;&#09;AspNetUserRoles ON AspNetRoles.Id = AspNetUserRoles.RoleId JOIN<br />
-		&#09;&#09;AspNetUsers ON AspNetUserRoles.UserId = AspNetUsers.Id<br />
+	<span style=padding-left:20px;">FROM AspNetRoles JOIN</span> <br />
+		<span style=padding-left:50px;">AspNetUserRoles ON AspNetRoles.Id = AspNetUserRoles.RoleId JOIN</span><br />
+		<span style=padding-left:50px;">AspNetUsers ON AspNetUserRoles.UserId = AspNetUsers.Id</span><br />
