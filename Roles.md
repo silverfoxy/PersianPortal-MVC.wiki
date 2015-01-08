@@ -5,7 +5,7 @@ Title field contains persian representation of the Role.
 # User To Role Assignment
 User the following query:
 <br />
-SELECT AspNetUsers.UserName, AspNetRoles.Name AS 'Role', AspNetRoles.Title
-	FROM AspNetRoles JOIN 
-		AspNetUserRoles ON AspNetRoles.Id = AspNetUserRoles.RoleId JOIN
-		AspNetUsers ON AspNetUserRoles.UserId = AspNetUsers.Id
+SELECT AspNetUsers.UserName, AspNetRoles.Name AS 'Role', AspNetRoles.Title<br />
+	FROM AspNetRoles JOIN <br />
+		AspNetUserRoles ON AspNetRoles.Id = AspNetUserRoles.RoleId JOIN<br />
+		AspNetUsers ON AspNetUserRoles.UserId = AspNetUsers.Id<br />
