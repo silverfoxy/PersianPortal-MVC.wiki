@@ -6,6 +6,6 @@ Title field contains persian representation of the Role.
 User the following query:
 <br />
 SELECT AspNetUsers.UserName, AspNetRoles.Name AS 'Role', AspNetRoles.Title<br />
-	FROM AspNetRoles JOIN <br />
-		AspNetUserRoles ON AspNetRoles.Id = AspNetUserRoles.RoleId JOIN<br />
-		AspNetUsers ON AspNetUserRoles.UserId = AspNetUsers.Id<br />
+	&#09;FROM AspNetRoles JOIN <br />
+		&#09;&#09;AspNetUserRoles ON AspNetRoles.Id = AspNetUserRoles.RoleId JOIN<br />
+		&#09;&#09;AspNetUsers ON AspNetUserRoles.UserId = AspNetUsers.Id<br />
